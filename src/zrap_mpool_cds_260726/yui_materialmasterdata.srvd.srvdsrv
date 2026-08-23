@@ -1,0 +1,5 @@
+@ObjectModel.leadingEntity.name: 'YC_MaterialMasterData_S'
+define service YUI_MATERIALMASTERDATA {
+  expose YC_MATERIALMASTERDATA_S as MaterialMasterDaAll;
+  expose YC_MATERIALMASTERDATA as MaterialMasterData;
+}

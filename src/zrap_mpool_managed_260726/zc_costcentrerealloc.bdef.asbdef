@@ -1,0 +1,19 @@
+projection;
+strict ( 2 );
+
+define behavior for ZC_CostCentreRealloc alias requests
+{
+  use create;
+  use update;
+  use delete;
+
+  use association _logs { create; }
+}
+
+define behavior for ZC_CostCentreReallocLogs alias logs
+{
+  use update;
+  use delete;
+
+  use association _reqest;
+}

@@ -1,0 +1,5 @@
+@MappingRole: true
+define role YI_MaterialMasterData {
+  grant select on YI_MaterialMasterData
+  where ( ) = ASPECT pfcg_auth ( 'S_TABU_NAM', ACTVT = '03', TABLE = 'YI_MATERIALMASTERDATA' );
+}

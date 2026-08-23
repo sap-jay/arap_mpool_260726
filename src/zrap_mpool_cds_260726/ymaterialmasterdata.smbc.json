@@ -1,0 +1,37 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "Maintain Material Master Data",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "serviceConfiguration": {
+    "serviceBinding": "YUI_MATERIALMASTERDATA_O4",
+    "serviceName": "YUI_MATERIALMASTERDATA_O4",
+    "serviceVersion": "0001",
+    "rootEntitySet": "MaterialMasterDaAll",
+    "name": "Material Master Data",
+    "transportObject": "YMATERIALMASTERDATAT",
+    "configurationGroup": "",
+    "skipRootEntity": "skip"
+  },
+  "appConfiguration": {
+    "listReport": {},
+    "objectPages": [
+      {
+        "entitySet": "MaterialMasterDaAll",
+        "variantManagement": "control",
+        "showTransportSelectionStrip": true
+      }
+    ],
+    "tableSettings": [
+      {
+        "entitySet": "MaterialMasterData",
+        "selectAll": true,
+        "rowCountMode": "auto",
+        "frozenColumnCount": 1,
+        "threshold": 10
+      }
+    ]
+  }
+}

@@ -1,0 +1,1333 @@
+@Metadata.layer: #CUSTOMER
+@UI: {
+  headerInfo: {
+    typeName: 'Material Master Data', 
+    typeNamePlural: 'Material Master Data', 
+    title: {
+      type: #STANDARD, 
+      value: 'Matnr'
+    }
+  }
+}
+annotate view YC_MaterialMasterData with
+{
+  @UI.identification: [ {
+    position: 1 
+  } ]
+  @UI.lineItem: [ {
+    position: 1 
+  } ]
+  @UI.facet: [ {
+    id: 'MaterialMasterData', 
+    purpose: #STANDARD, 
+    type: #IDENTIFICATION_REFERENCE, 
+    label: 'Material Master Data', 
+    position: 1 
+  } ]
+  Matnr;
+  
+  @UI.identification: [ {
+    position: 2 , 
+    label: 'Ersda'
+  } ]
+  @UI.lineItem: [ {
+    position: 2 , 
+    label: 'Ersda'
+  } ]
+  Ersda;
+  
+  @UI.identification: [ {
+    position: 3 , 
+    label: 'Ernam'
+  } ]
+  @UI.lineItem: [ {
+    position: 3 , 
+    label: 'Ernam'
+  } ]
+  Ernam;
+  
+  @UI.identification: [ {
+    position: 4 , 
+    label: 'Laeda'
+  } ]
+  @UI.lineItem: [ {
+    position: 4 , 
+    label: 'Laeda'
+  } ]
+  Laeda;
+  
+  @UI.identification: [ {
+    position: 5 , 
+    label: 'Aenam'
+  } ]
+  @UI.lineItem: [ {
+    position: 5 , 
+    label: 'Aenam'
+  } ]
+  Aenam;
+  
+  @UI.identification: [ {
+    position: 6 , 
+    label: 'Vpsta'
+  } ]
+  @UI.lineItem: [ {
+    position: 6 , 
+    label: 'Vpsta'
+  } ]
+  Vpsta;
+  
+  @UI.identification: [ {
+    position: 7 , 
+    label: 'Pstat'
+  } ]
+  @UI.lineItem: [ {
+    position: 7 , 
+    label: 'Pstat'
+  } ]
+  Pstat;
+  
+  @UI.identification: [ {
+    position: 8 , 
+    label: 'Lvorm'
+  } ]
+  @UI.lineItem: [ {
+    position: 8 , 
+    label: 'Lvorm'
+  } ]
+  Lvorm;
+  
+  @UI.identification: [ {
+    position: 9 , 
+    label: 'Mtart'
+  } ]
+  @UI.lineItem: [ {
+    position: 9 , 
+    label: 'Mtart'
+  } ]
+  Mtart;
+  
+  @UI.identification: [ {
+    position: 10 , 
+    label: 'Mbrsh'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 , 
+    label: 'Mbrsh'
+  } ]
+  Mbrsh;
+  
+  @UI.identification: [ {
+    position: 11 , 
+    label: 'Matkl'
+  } ]
+  Matkl;
+  
+  @UI.identification: [ {
+    position: 12 , 
+    label: 'Bismt'
+  } ]
+  Bismt;
+  
+  @UI.identification: [ {
+    position: 13 , 
+    label: 'Meins'
+  } ]
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  Meins;
+  
+  @UI.identification: [ {
+    position: 14 , 
+    label: 'Bstme'
+  } ]
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  Bstme;
+  
+  @UI.identification: [ {
+    position: 15 , 
+    label: 'Zeinr'
+  } ]
+  Zeinr;
+  
+  @UI.identification: [ {
+    position: 16 , 
+    label: 'Zeiar'
+  } ]
+  Zeiar;
+  
+  @UI.identification: [ {
+    position: 17 , 
+    label: 'Zeivr'
+  } ]
+  Zeivr;
+  
+  @UI.identification: [ {
+    position: 18 , 
+    label: 'Zeifo'
+  } ]
+  Zeifo;
+  
+  @UI.identification: [ {
+    position: 19 , 
+    label: 'Aeszn'
+  } ]
+  Aeszn;
+  
+  @UI.identification: [ {
+    position: 20 , 
+    label: 'Blatt'
+  } ]
+  Blatt;
+  
+  @UI.identification: [ {
+    position: 21 , 
+    label: 'Blanz'
+  } ]
+  Blanz;
+  
+  @UI.identification: [ {
+    position: 22 , 
+    label: 'Ferth'
+  } ]
+  Ferth;
+  
+  @UI.identification: [ {
+    position: 23 , 
+    label: 'Formt'
+  } ]
+  Formt;
+  
+  @UI.identification: [ {
+    position: 24 , 
+    label: 'Groes'
+  } ]
+  Groes;
+  
+  @UI.identification: [ {
+    position: 25 , 
+    label: 'Wrkst'
+  } ]
+  Wrkst;
+  
+  @UI.identification: [ {
+    position: 26 , 
+    label: 'Normt'
+  } ]
+  Normt;
+  
+  @UI.identification: [ {
+    position: 27 , 
+    label: 'Labor'
+  } ]
+  Labor;
+  
+  @UI.identification: [ {
+    position: 28 , 
+    label: 'Ekwsl'
+  } ]
+  Ekwsl;
+  
+  @UI.identification: [ {
+    position: 29 , 
+    label: 'Brgew'
+  } ]
+  Brgew;
+  
+  @UI.identification: [ {
+    position: 30 , 
+    label: 'Ntgew'
+  } ]
+  Ntgew;
+  
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  Gewei;
+  
+  @UI.identification: [ {
+    position: 31 , 
+    label: 'Volum'
+  } ]
+  Volum;
+  
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  Voleh;
+  
+  @UI.identification: [ {
+    position: 32 , 
+    label: 'Behvo'
+  } ]
+  Behvo;
+  
+  @UI.identification: [ {
+    position: 33 , 
+    label: 'Raube'
+  } ]
+  Raube;
+  
+  @UI.identification: [ {
+    position: 34 , 
+    label: 'Tempb'
+  } ]
+  Tempb;
+  
+  @UI.identification: [ {
+    position: 35 , 
+    label: 'Disst'
+  } ]
+  Disst;
+  
+  @UI.identification: [ {
+    position: 36 , 
+    label: 'Tragr'
+  } ]
+  Tragr;
+  
+  @UI.identification: [ {
+    position: 37 , 
+    label: 'Stoff'
+  } ]
+  Stoff;
+  
+  @UI.identification: [ {
+    position: 38 , 
+    label: 'Spart'
+  } ]
+  Spart;
+  
+  @UI.identification: [ {
+    position: 39 , 
+    label: 'Kunnr'
+  } ]
+  Kunnr;
+  
+  @UI.identification: [ {
+    position: 40 , 
+    label: 'Eannr'
+  } ]
+  Eannr;
+  
+  @UI.identification: [ {
+    position: 41 , 
+    label: 'Bwvor'
+  } ]
+  Bwvor;
+  
+  @UI.identification: [ {
+    position: 42 , 
+    label: 'Bwscl'
+  } ]
+  Bwscl;
+  
+  @UI.identification: [ {
+    position: 43 , 
+    label: 'Saiso'
+  } ]
+  Saiso;
+  
+  @UI.identification: [ {
+    position: 44 , 
+    label: 'Etiar'
+  } ]
+  Etiar;
+  
+  @UI.identification: [ {
+    position: 45 , 
+    label: 'Etifo'
+  } ]
+  Etifo;
+  
+  @UI.identification: [ {
+    position: 46 , 
+    label: 'Entar'
+  } ]
+  Entar;
+  
+  @UI.identification: [ {
+    position: 47 , 
+    label: 'Ean11'
+  } ]
+  Ean11;
+  
+  @UI.identification: [ {
+    position: 48 , 
+    label: 'Numtp'
+  } ]
+  Numtp;
+  
+  @UI.identification: [ {
+    position: 49 , 
+    label: 'Laeng'
+  } ]
+  Laeng;
+  
+  @UI.identification: [ {
+    position: 50 , 
+    label: 'Breit'
+  } ]
+  Breit;
+  
+  @UI.identification: [ {
+    position: 51 , 
+    label: 'Hoehe'
+  } ]
+  Hoehe;
+  
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  Meabm;
+  
+  @UI.identification: [ {
+    position: 52 , 
+    label: 'Prdha'
+  } ]
+  Prdha;
+  
+  @UI.identification: [ {
+    position: 53 , 
+    label: 'Aeklk'
+  } ]
+  Aeklk;
+  
+  @UI.identification: [ {
+    position: 54 , 
+    label: 'Cadkz'
+  } ]
+  Cadkz;
+  
+  @UI.identification: [ {
+    position: 55 , 
+    label: 'Qmpur'
+  } ]
+  Qmpur;
+  
+  @UI.identification: [ {
+    position: 56 , 
+    label: 'Ergew'
+  } ]
+  Ergew;
+  
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  Ergei;
+  
+  @UI.identification: [ {
+    position: 57 , 
+    label: 'Ervol'
+  } ]
+  Ervol;
+  
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  Ervoe;
+  
+  @UI.identification: [ {
+    position: 58 , 
+    label: 'Gewto'
+  } ]
+  Gewto;
+  
+  @UI.identification: [ {
+    position: 59 , 
+    label: 'Volto'
+  } ]
+  Volto;
+  
+  @UI.identification: [ {
+    position: 60 , 
+    label: 'Vabme'
+  } ]
+  Vabme;
+  
+  @UI.identification: [ {
+    position: 61 , 
+    label: 'Kzrev'
+  } ]
+  Kzrev;
+  
+  @UI.identification: [ {
+    position: 62 , 
+    label: 'Kzkfg'
+  } ]
+  Kzkfg;
+  
+  @UI.identification: [ {
+    position: 63 , 
+    label: 'Xchpf'
+  } ]
+  Xchpf;
+  
+  @UI.identification: [ {
+    position: 64 , 
+    label: 'Vhart'
+  } ]
+  Vhart;
+  
+  @UI.identification: [ {
+    position: 65 , 
+    label: 'Fuelg'
+  } ]
+  Fuelg;
+  
+  @UI.identification: [ {
+    position: 66 , 
+    label: 'Stfak'
+  } ]
+  Stfak;
+  
+  @UI.identification: [ {
+    position: 67 , 
+    label: 'Magrv'
+  } ]
+  Magrv;
+  
+  @UI.identification: [ {
+    position: 68 , 
+    label: 'Begru'
+  } ]
+  Begru;
+  
+  @UI.identification: [ {
+    position: 69 , 
+    label: 'Datab'
+  } ]
+  Datab;
+  
+  @UI.identification: [ {
+    position: 70 , 
+    label: 'Liqdt'
+  } ]
+  Liqdt;
+  
+  @UI.identification: [ {
+    position: 71 , 
+    label: 'Saisj'
+  } ]
+  Saisj;
+  
+  @UI.identification: [ {
+    position: 72 , 
+    label: 'Plgtp'
+  } ]
+  Plgtp;
+  
+  @UI.identification: [ {
+    position: 73 , 
+    label: 'Mlgut'
+  } ]
+  Mlgut;
+  
+  @UI.identification: [ {
+    position: 74 , 
+    label: 'Extwg'
+  } ]
+  Extwg;
+  
+  @UI.identification: [ {
+    position: 75 , 
+    label: 'Satnr'
+  } ]
+  Satnr;
+  
+  @UI.identification: [ {
+    position: 76 , 
+    label: 'Attyp'
+  } ]
+  Attyp;
+  
+  @UI.identification: [ {
+    position: 77 , 
+    label: 'Kzkup'
+  } ]
+  Kzkup;
+  
+  @UI.identification: [ {
+    position: 78 , 
+    label: 'Kznfm'
+  } ]
+  Kznfm;
+  
+  @UI.identification: [ {
+    position: 79 , 
+    label: 'Pmata'
+  } ]
+  Pmata;
+  
+  @UI.identification: [ {
+    position: 80 , 
+    label: 'Mstae'
+  } ]
+  Mstae;
+  
+  @UI.identification: [ {
+    position: 81 , 
+    label: 'Mstav'
+  } ]
+  Mstav;
+  
+  @UI.identification: [ {
+    position: 82 , 
+    label: 'Mstde'
+  } ]
+  Mstde;
+  
+  @UI.identification: [ {
+    position: 83 , 
+    label: 'Mstdv'
+  } ]
+  Mstdv;
+  
+  @UI.identification: [ {
+    position: 84 , 
+    label: 'Taklv'
+  } ]
+  Taklv;
+  
+  @UI.identification: [ {
+    position: 85 , 
+    label: 'Rbnrm'
+  } ]
+  Rbnrm;
+  
+  @UI.identification: [ {
+    position: 86 , 
+    label: 'Mhdrz'
+  } ]
+  Mhdrz;
+  
+  @UI.identification: [ {
+    position: 87 , 
+    label: 'Mhdhb'
+  } ]
+  Mhdhb;
+  
+  @UI.identification: [ {
+    position: 88 , 
+    label: 'Mhdlp'
+  } ]
+  Mhdlp;
+  
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  Inhme;
+  
+  @UI.identification: [ {
+    position: 89 , 
+    label: 'Inhal'
+  } ]
+  Inhal;
+  
+  @UI.identification: [ {
+    position: 90 , 
+    label: 'Vpreh'
+  } ]
+  Vpreh;
+  
+  @UI.identification: [ {
+    position: 91 , 
+    label: 'Etiag'
+  } ]
+  Etiag;
+  
+  @UI.identification: [ {
+    position: 92 , 
+    label: 'Inhbr'
+  } ]
+  Inhbr;
+  
+  @UI.identification: [ {
+    position: 93 , 
+    label: 'Cmeth'
+  } ]
+  Cmeth;
+  
+  @UI.identification: [ {
+    position: 94 , 
+    label: 'Cuobf'
+  } ]
+  Cuobf;
+  
+  @UI.identification: [ {
+    position: 95 , 
+    label: 'Kzumw'
+  } ]
+  Kzumw;
+  
+  @UI.identification: [ {
+    position: 96 , 
+    label: 'Kosch'
+  } ]
+  Kosch;
+  
+  @UI.identification: [ {
+    position: 97 , 
+    label: 'Sprof'
+  } ]
+  Sprof;
+  
+  @UI.identification: [ {
+    position: 98 , 
+    label: 'Nrfhg'
+  } ]
+  Nrfhg;
+  
+  @UI.identification: [ {
+    position: 99 , 
+    label: 'Mfrpn'
+  } ]
+  Mfrpn;
+  
+  @UI.identification: [ {
+    position: 100 , 
+    label: 'Mfrnr'
+  } ]
+  Mfrnr;
+  
+  @UI.identification: [ {
+    position: 101 , 
+    label: 'Bmatn'
+  } ]
+  Bmatn;
+  
+  @UI.identification: [ {
+    position: 102 , 
+    label: 'Mprof'
+  } ]
+  Mprof;
+  
+  @UI.identification: [ {
+    position: 103 , 
+    label: 'Kzwsm'
+  } ]
+  Kzwsm;
+  
+  @UI.identification: [ {
+    position: 104 , 
+    label: 'Saity'
+  } ]
+  Saity;
+  
+  @UI.identification: [ {
+    position: 105 , 
+    label: 'Profl'
+  } ]
+  Profl;
+  
+  @UI.identification: [ {
+    position: 106 , 
+    label: 'Ihivi'
+  } ]
+  Ihivi;
+  
+  @UI.identification: [ {
+    position: 107 , 
+    label: 'Iloos'
+  } ]
+  Iloos;
+  
+  @UI.identification: [ {
+    position: 108 , 
+    label: 'Serlv'
+  } ]
+  Serlv;
+  
+  @UI.identification: [ {
+    position: 109 , 
+    label: 'Kzgvh'
+  } ]
+  Kzgvh;
+  
+  @UI.identification: [ {
+    position: 110 , 
+    label: 'Xgchp'
+  } ]
+  Xgchp;
+  
+  @UI.identification: [ {
+    position: 111 , 
+    label: 'Kzeff'
+  } ]
+  Kzeff;
+  
+  @UI.identification: [ {
+    position: 112 , 
+    label: 'Compl'
+  } ]
+  Compl;
+  
+  @UI.identification: [ {
+    position: 113 , 
+    label: 'Iprkz'
+  } ]
+  Iprkz;
+  
+  @UI.identification: [ {
+    position: 114 , 
+    label: 'Rdmhd'
+  } ]
+  Rdmhd;
+  
+  @UI.identification: [ {
+    position: 115 , 
+    label: 'Przus'
+  } ]
+  Przus;
+  
+  @UI.identification: [ {
+    position: 116 , 
+    label: 'MtposMara'
+  } ]
+  MtposMara;
+  
+  @UI.identification: [ {
+    position: 117 , 
+    label: 'Bflme'
+  } ]
+  Bflme;
+  
+  @UI.identification: [ {
+    position: 118 , 
+    label: 'Matfi'
+  } ]
+  Matfi;
+  
+  @UI.identification: [ {
+    position: 119 , 
+    label: 'Cmrel'
+  } ]
+  Cmrel;
+  
+  @UI.identification: [ {
+    position: 120 , 
+    label: 'Bbtyp'
+  } ]
+  Bbtyp;
+  
+  @UI.identification: [ {
+    position: 121 , 
+    label: 'SledBbd'
+  } ]
+  SledBbd;
+  
+  @UI.identification: [ {
+    position: 122 , 
+    label: 'GtinVariant'
+  } ]
+  GtinVariant;
+  
+  @UI.identification: [ {
+    position: 123 , 
+    label: 'Gennr'
+  } ]
+  Gennr;
+  
+  @UI.identification: [ {
+    position: 124 , 
+    label: 'Rmatp'
+  } ]
+  Rmatp;
+  
+  @UI.identification: [ {
+    position: 125 , 
+    label: 'GdsRelevant'
+  } ]
+  GdsRelevant;
+  
+  @UI.identification: [ {
+    position: 126 , 
+    label: 'Weora'
+  } ]
+  Weora;
+  
+  @UI.identification: [ {
+    position: 127 , 
+    label: 'HutypDflt'
+  } ]
+  HutypDflt;
+  
+  @UI.identification: [ {
+    position: 128 , 
+    label: 'Pilferable'
+  } ]
+  Pilferable;
+  
+  @UI.identification: [ {
+    position: 129 , 
+    label: 'Whstc'
+  } ]
+  Whstc;
+  
+  @UI.identification: [ {
+    position: 130 , 
+    label: 'Whmatgr'
+  } ]
+  Whmatgr;
+  
+  @UI.identification: [ {
+    position: 131 , 
+    label: 'Hndlcode'
+  } ]
+  Hndlcode;
+  
+  @UI.identification: [ {
+    position: 132 , 
+    label: 'Hazmat'
+  } ]
+  Hazmat;
+  
+  @UI.identification: [ {
+    position: 133 , 
+    label: 'Hutyp'
+  } ]
+  Hutyp;
+  
+  @UI.identification: [ {
+    position: 134 , 
+    label: 'TareVar'
+  } ]
+  TareVar;
+  
+  @UI.identification: [ {
+    position: 135 , 
+    label: 'Maxc'
+  } ]
+  Maxc;
+  
+  @UI.identification: [ {
+    position: 136 , 
+    label: 'MaxcTol'
+  } ]
+  MaxcTol;
+  
+  @UI.identification: [ {
+    position: 137 , 
+    label: 'Maxl'
+  } ]
+  Maxl;
+  
+  @UI.identification: [ {
+    position: 138 , 
+    label: 'Maxb'
+  } ]
+  Maxb;
+  
+  @UI.identification: [ {
+    position: 139 , 
+    label: 'Maxh'
+  } ]
+  Maxh;
+  
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  MaxdimUom;
+  
+  @UI.identification: [ {
+    position: 140 , 
+    label: 'Herkl'
+  } ]
+  Herkl;
+  
+  @UI.identification: [ {
+    position: 141 , 
+    label: 'Mfrgr'
+  } ]
+  Mfrgr;
+  
+  @UI.identification: [ {
+    position: 142 , 
+    label: 'Qqtime'
+  } ]
+  Qqtime;
+  
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  Qqtimeuom;
+  
+  @UI.identification: [ {
+    position: 143 , 
+    label: 'Qgrp'
+  } ]
+  Qgrp;
+  
+  @UI.identification: [ {
+    position: 144 , 
+    label: 'Serial'
+  } ]
+  Serial;
+  
+  @UI.identification: [ {
+    position: 145 , 
+    label: 'PsSmartform'
+  } ]
+  PsSmartform;
+  
+  @UI.identification: [ {
+    position: 146 , 
+    label: 'Logunit'
+  } ]
+  @Consumption.valueHelpDefinition: [ {
+    entity: {
+      name: 'I_UnitOfMeasureStdVH', 
+      element: 'UnitOfMeasure'
+    }, 
+    useForValidation: true
+  } ]
+  Logunit;
+  
+  @UI.identification: [ {
+    position: 147 , 
+    label: 'Cwqrel'
+  } ]
+  Cwqrel;
+  
+  @UI.identification: [ {
+    position: 148 , 
+    label: 'Cwqproc'
+  } ]
+  Cwqproc;
+  
+  @UI.identification: [ {
+    position: 149 , 
+    label: 'Cwqtolgr'
+  } ]
+  Cwqtolgr;
+  
+  @UI.identification: [ {
+    position: 150 , 
+    label: 'Adprof'
+  } ]
+  Adprof;
+  
+  @UI.identification: [ {
+    position: 151 , 
+    label: 'Ipmipproduct'
+  } ]
+  Ipmipproduct;
+  
+  @UI.identification: [ {
+    position: 152 , 
+    label: 'AllowPmatIgno'
+  } ]
+  AllowPmatIgno;
+  
+  @UI.identification: [ {
+    position: 153 , 
+    label: 'Medium'
+  } ]
+  Medium;
+  
+  @UI.identification: [ {
+    position: 154 , 
+    label: 'Commodity'
+  } ]
+  Commodity;
+  
+  @UI.identification: [ {
+    position: 155 , 
+    label: 'AnimalOrigin'
+  } ]
+  AnimalOrigin;
+  
+  @UI.identification: [ {
+    position: 156 , 
+    label: 'TextileCompInd'
+  } ]
+  TextileCompInd;
+  
+  @UI.identification: [ {
+    position: 157 , 
+    label: 'Anp'
+  } ]
+  Anp;
+  
+  @UI.identification: [ {
+    position: 158 , 
+    label: 'Packcode'
+  } ]
+  Packcode;
+  
+  @UI.identification: [ {
+    position: 159 , 
+    label: 'DgPackStatus'
+  } ]
+  DgPackStatus;
+  
+  @UI.identification: [ {
+    position: 160 , 
+    label: 'Mcond'
+  } ]
+  Mcond;
+  
+  @UI.identification: [ {
+    position: 161 , 
+    label: 'Retdelc'
+  } ]
+  Retdelc;
+  
+  @UI.identification: [ {
+    position: 162 , 
+    label: 'LoglevReto'
+  } ]
+  LoglevReto;
+  
+  @UI.identification: [ {
+    position: 163 , 
+    label: 'Nsnid'
+  } ]
+  Nsnid;
+  
+  @UI.identification: [ {
+    position: 164 , 
+    label: 'AdspcSpc'
+  } ]
+  AdspcSpc;
+  
+  @UI.identification: [ {
+    position: 165 , 
+    label: 'Imatn'
+  } ]
+  Imatn;
+  
+  @UI.identification: [ {
+    position: 166 , 
+    label: 'Picnum'
+  } ]
+  Picnum;
+  
+  @UI.identification: [ {
+    position: 167 , 
+    label: 'Bstat'
+  } ]
+  Bstat;
+  
+  @UI.identification: [ {
+    position: 168 , 
+    label: 'ColorAtinn'
+  } ]
+  ColorAtinn;
+  
+  @UI.identification: [ {
+    position: 169 , 
+    label: 'Size1Atinn'
+  } ]
+  Size1Atinn;
+  
+  @UI.identification: [ {
+    position: 170 , 
+    label: 'Size2Atinn'
+  } ]
+  Size2Atinn;
+  
+  @UI.identification: [ {
+    position: 171 , 
+    label: 'Color'
+  } ]
+  Color;
+  
+  @UI.identification: [ {
+    position: 172 , 
+    label: 'Size1'
+  } ]
+  Size1;
+  
+  @UI.identification: [ {
+    position: 173 , 
+    label: 'Size2'
+  } ]
+  Size2;
+  
+  @UI.identification: [ {
+    position: 174 , 
+    label: 'FreeChar'
+  } ]
+  FreeChar;
+  
+  @UI.identification: [ {
+    position: 175 , 
+    label: 'CareCode'
+  } ]
+  CareCode;
+  
+  @UI.identification: [ {
+    position: 176 , 
+    label: 'BrandId'
+  } ]
+  BrandId;
+  
+  @UI.identification: [ {
+    position: 177 , 
+    label: 'FiberCode1'
+  } ]
+  FiberCode1;
+  
+  @UI.identification: [ {
+    position: 178 , 
+    label: 'FiberPart1'
+  } ]
+  FiberPart1;
+  
+  @UI.identification: [ {
+    position: 179 , 
+    label: 'FiberCode2'
+  } ]
+  FiberCode2;
+  
+  @UI.identification: [ {
+    position: 180 , 
+    label: 'FiberPart2'
+  } ]
+  FiberPart2;
+  
+  @UI.identification: [ {
+    position: 181 , 
+    label: 'FiberCode3'
+  } ]
+  FiberCode3;
+  
+  @UI.identification: [ {
+    position: 182 , 
+    label: 'FiberPart3'
+  } ]
+  FiberPart3;
+  
+  @UI.identification: [ {
+    position: 183 , 
+    label: 'FiberCode4'
+  } ]
+  FiberCode4;
+  
+  @UI.identification: [ {
+    position: 184 , 
+    label: 'FiberPart4'
+  } ]
+  FiberPart4;
+  
+  @UI.identification: [ {
+    position: 185 , 
+    label: 'FiberCode5'
+  } ]
+  FiberCode5;
+  
+  @UI.identification: [ {
+    position: 186 , 
+    label: 'FiberPart5'
+  } ]
+  FiberPart5;
+  
+  @UI.identification: [ {
+    position: 187 , 
+    label: 'Fashgrd'
+  } ]
+  Fashgrd;
+  
+  @UI.identification: [ {
+    position: 188 , 
+    label: 'Cobjid'
+  } ]
+  Cobjid;
+  
+  @UI.identification: [ {
+    position: 189 , 
+    label: 'Cotype'
+  } ]
+  Cotype;
+  
+  @UI.identification: [ {
+    position: 190 , 
+    label: 'Oigroupnam'
+  } ]
+  Oigroupnam;
+  
+  @UI.identification: [ {
+    position: 191 , 
+    label: 'Oitrind'
+  } ]
+  Oitrind;
+  
+  @UI.identification: [ {
+    position: 192 , 
+    label: 'Oihmtxgr'
+  } ]
+  Oihmtxgr;
+  
+  @UI.identification: [ {
+    position: 193 , 
+    label: 'ZfdbNdc'
+  } ]
+  ZfdbNdc;
+  
+  @UI.identification: [ {
+    position: 194 , 
+    label: 'ZsmxCmatn'
+  } ]
+  ZsmxCmatn;
+  
+  @UI.identification: [ {
+    position: 195 , 
+    label: 'ZsmxFmlkz'
+  } ]
+  ZsmxFmlkz;
+  
+  @UI.identification: [ {
+    position: 196 , 
+    label: 'ZsmxKnskz'
+  } ]
+  ZsmxKnskz;
+  
+  @UI.identification: [ {
+    position: 197 , 
+    label: 'ZsmxVrtkz'
+  } ]
+  ZsmxVrtkz;
+}

@@ -12,7 +12,7 @@ ENDCLASS.
 
 
 
-CLASS zcl_abaponcloud IMPLEMENTATION.
+CLASS ZCL_ABAPONCLOUD IMPLEMENTATION.
 
 
   METHOD if_oo_adt_classrun~main.

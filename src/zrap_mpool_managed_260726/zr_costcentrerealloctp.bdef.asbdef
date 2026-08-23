@@ -1,0 +1,38 @@
+managed implementation in class zbp_r_costcentre1realloctp unique;
+strict ( 2 );
+
+define behavior for ZR_CostCentreReallocTP alias requests
+persistent table yccr0001
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+
+  field ( readonly : update ) RequestId;
+  create ( authorization : global );
+  update;
+  delete;
+  //field ( readonly ) RequestId;
+  association _logs { create; }
+
+  mapping for yccr0001
+    {
+      RequestId          = request_id;
+      CurrentKostl       = current_kostl;
+      NewKostal          = new_kostal;
+      BudgetImpactAmount = budget_impact_amount;
+      RejectionReason    = rejection_reason;
+    }
+}
+
+define behavior for ZI_CostCentreReallocLogs alias logs
+persistent table yccr0002
+lock dependent by _reqest
+authorization dependent by _reqest
+//etag master <field_name>
+{
+  update;
+  delete;
+  field ( readonly ) RequestId, LogId;
+  association _reqest;
+}

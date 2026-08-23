@@ -1,0 +1,15 @@
+@Metadata.layer: #CORE
+annotate entity ZC_CostCentreReallocLogs with
+{
+
+  @UI.lineItem: [{ position: 10 }]
+  LogId;
+  @UI.lineItem: [{ position: 20 }]
+  ActionType;
+  @UI.lineItem: [{ position: 30 }]
+  Actor;
+  @UI.lineItem: [{ position: 40 }]
+  ActionAt;
+  @UI.lineItem: [{ position: 50 }]
+  Comments;
+}

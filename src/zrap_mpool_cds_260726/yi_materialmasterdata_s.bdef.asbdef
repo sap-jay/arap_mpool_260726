@@ -1,0 +1,295 @@
+managed with additional save implementation in class YBP_I_MATERIALMASTERDATA_S unique;
+strict ( 1 );
+with draft;
+define behavior for YI_MaterialMasterData_S alias MaterialMasterDaAll
+draft table YMARA_D_S
+with unmanaged save
+lock master total etag LastChangedAtMax
+authorization master( global )
+{
+  field ( readonly )
+   SingletonID;
+
+  field ( features : instance )
+   TransportRequestID;
+
+  field ( notrigger )
+   SingletonID,
+   LastChangedAtMax;
+
+
+  update;
+  internal create;
+  internal delete;
+
+  draft action ( features : instance ) Edit with additional implementation;
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Resume;
+  draft determine action Prepare {
+    validation MaterialMasterData ~ ValidateDataConsistency;
+  }
+  action ( features : instance ) SelectCustomizingTransptReq parameter D_SelectCustomizingTransptReqP result [1] $self;
+
+  association _MaterialMasterData { create ( features : instance ); with draft; }
+
+  validation ValidateTransportRequest on save ##NOT_ASSIGNED_TO_DETACT
+  {
+    create;
+    update;
+  }
+
+  side effects
+  {
+    action SelectCustomizingTransptReq affects
+        $self;
+  }
+
+}
+
+define behavior for YI_MaterialMasterData alias MaterialMasterData ##UNMAPPED_FIELD
+persistent table YMARA
+draft table YMARA_D
+lock dependent by _MaterialMasterDaAll
+authorization dependent by _MaterialMasterDaAll
+{
+  field ( mandatory : create )
+   Matnr;
+
+  field ( readonly )
+   SingletonID;
+
+  field ( readonly : update )
+   Matnr;
+
+  field ( notrigger )
+   SingletonID;
+
+
+  update( features : global );
+  delete( features : global );
+
+  mapping for YMARA
+  {
+    Matnr = MATNR;
+    Ersda = ERSDA;
+    Ernam = ERNAM;
+    Laeda = LAEDA;
+    Aenam = AENAM;
+    Vpsta = VPSTA;
+    Pstat = PSTAT;
+    Lvorm = LVORM;
+    Mtart = MTART;
+    Mbrsh = MBRSH;
+    Matkl = MATKL;
+    Bismt = BISMT;
+    Meins = MEINS;
+    Bstme = BSTME;
+    Zeinr = ZEINR;
+    Zeiar = ZEIAR;
+    Zeivr = ZEIVR;
+    Zeifo = ZEIFO;
+    Aeszn = AESZN;
+    Blatt = BLATT;
+    Blanz = BLANZ;
+    Ferth = FERTH;
+    Formt = FORMT;
+    Groes = GROES;
+    Wrkst = WRKST;
+    Normt = NORMT;
+    Labor = LABOR;
+    Ekwsl = EKWSL;
+    Brgew = BRGEW;
+    Ntgew = NTGEW;
+    Gewei = GEWEI;
+    Volum = VOLUM;
+    Voleh = VOLEH;
+    Behvo = BEHVO;
+    Raube = RAUBE;
+    Tempb = TEMPB;
+    Disst = DISST;
+    Tragr = TRAGR;
+    Stoff = STOFF;
+    Spart = SPART;
+    Kunnr = KUNNR;
+    Eannr = EANNR;
+    Bwvor = BWVOR;
+    Bwscl = BWSCL;
+    Saiso = SAISO;
+    Etiar = ETIAR;
+    Etifo = ETIFO;
+    Entar = ENTAR;
+    Ean11 = EAN11;
+    Numtp = NUMTP;
+    Laeng = LAENG;
+    Breit = BREIT;
+    Hoehe = HOEHE;
+    Meabm = MEABM;
+    Prdha = PRDHA;
+    Aeklk = AEKLK;
+    Cadkz = CADKZ;
+    Qmpur = QMPUR;
+    Ergew = ERGEW;
+    Ergei = ERGEI;
+    Ervol = ERVOL;
+    Ervoe = ERVOE;
+    Gewto = GEWTO;
+    Volto = VOLTO;
+    Vabme = VABME;
+    Kzrev = KZREV;
+    Kzkfg = KZKFG;
+    Xchpf = XCHPF;
+    Vhart = VHART;
+    Fuelg = FUELG;
+    Stfak = STFAK;
+    Magrv = MAGRV;
+    Begru = BEGRU;
+    Datab = DATAB;
+    Liqdt = LIQDT;
+    Saisj = SAISJ;
+    Plgtp = PLGTP;
+    Mlgut = MLGUT;
+    Extwg = EXTWG;
+    Satnr = SATNR;
+    Attyp = ATTYP;
+    Kzkup = KZKUP;
+    Kznfm = KZNFM;
+    Pmata = PMATA;
+    Mstae = MSTAE;
+    Mstav = MSTAV;
+    Mstde = MSTDE;
+    Mstdv = MSTDV;
+    Taklv = TAKLV;
+    Rbnrm = RBNRM;
+    Mhdrz = MHDRZ;
+    Mhdhb = MHDHB;
+    Mhdlp = MHDLP;
+    Inhme = INHME;
+    Inhal = INHAL;
+    Vpreh = VPREH;
+    Etiag = ETIAG;
+    Inhbr = INHBR;
+    Cmeth = CMETH;
+    Cuobf = CUOBF;
+    Kzumw = KZUMW;
+    Kosch = KOSCH;
+    Sprof = SPROF;
+    Nrfhg = NRFHG;
+    Mfrpn = MFRPN;
+    Mfrnr = MFRNR;
+    Bmatn = BMATN;
+    Mprof = MPROF;
+    Kzwsm = KZWSM;
+    Saity = SAITY;
+    Profl = PROFL;
+    Ihivi = IHIVI;
+    Iloos = ILOOS;
+    Serlv = SERLV;
+    Kzgvh = KZGVH;
+    Xgchp = XGCHP;
+    Kzeff = KZEFF;
+    Compl = COMPL;
+    Iprkz = IPRKZ;
+    Rdmhd = RDMHD;
+    Przus = PRZUS;
+    MtposMara = MTPOS_MARA;
+    Bflme = BFLME;
+    Matfi = MATFI;
+    Cmrel = CMREL;
+    Bbtyp = BBTYP;
+    SledBbd = SLED_BBD;
+    GtinVariant = GTIN_VARIANT;
+    Gennr = GENNR;
+    Rmatp = RMATP;
+    GdsRelevant = GDS_RELEVANT;
+    Weora = WEORA;
+    HutypDflt = HUTYP_DFLT;
+    Pilferable = PILFERABLE;
+    Whstc = WHSTC;
+    Whmatgr = WHMATGR;
+    Hndlcode = HNDLCODE;
+    Hazmat = HAZMAT;
+    Hutyp = HUTYP;
+    TareVar = TARE_VAR;
+    Maxc = MAXC;
+    MaxcTol = MAXC_TOL;
+    Maxl = MAXL;
+    Maxb = MAXB;
+    Maxh = MAXH;
+    MaxdimUom = MAXDIM_UOM;
+    Herkl = HERKL;
+    Mfrgr = MFRGR;
+    Qqtime = QQTIME;
+    Qqtimeuom = QQTIMEUOM;
+    Qgrp = QGRP;
+    Serial = SERIAL;
+    PsSmartform = PS_SMARTFORM;
+    Logunit = LOGUNIT;
+    Cwqrel = CWQREL;
+    Cwqproc = CWQPROC;
+    Cwqtolgr = CWQTOLGR;
+    Adprof = ADPROF;
+    Ipmipproduct = IPMIPPRODUCT;
+    AllowPmatIgno = ALLOW_PMAT_IGNO;
+    Medium = MEDIUM;
+    Commodity = COMMODITY;
+    AnimalOrigin = ANIMAL_ORIGIN;
+    TextileCompInd = TEXTILE_COMP_IND;
+    Anp = ANP;
+    Packcode = PACKCODE;
+    DgPackStatus = DG_PACK_STATUS;
+    Mcond = MCOND;
+    Retdelc = RETDELC;
+    LoglevReto = LOGLEV_RETO;
+    Nsnid = NSNID;
+    AdspcSpc = ADSPC_SPC;
+    Imatn = IMATN;
+    Picnum = PICNUM;
+    Bstat = BSTAT;
+    ColorAtinn = COLOR_ATINN;
+    Size1Atinn = SIZE1_ATINN;
+    Size2Atinn = SIZE2_ATINN;
+    Color = COLOR;
+    Size1 = SIZE1;
+    Size2 = SIZE2;
+    FreeChar = FREE_CHAR;
+    CareCode = CARE_CODE;
+    BrandId = BRAND_ID;
+    FiberCode1 = FIBER_CODE1;
+    FiberPart1 = FIBER_PART1;
+    FiberCode2 = FIBER_CODE2;
+    FiberPart2 = FIBER_PART2;
+    FiberCode3 = FIBER_CODE3;
+    FiberPart3 = FIBER_PART3;
+    FiberCode4 = FIBER_CODE4;
+    FiberPart4 = FIBER_PART4;
+    FiberCode5 = FIBER_CODE5;
+    FiberPart5 = FIBER_PART5;
+    Fashgrd = FASHGRD;
+    Cobjid = COBJID;
+    Cotype = COTYPE;
+    Oigroupnam = OIGROUPNAM;
+    Oitrind = OITRIND;
+    Oihmtxgr = OIHMTXGR;
+    ZfdbNdc = ZFDB_NDC;
+    ZsmxCmatn = ZSMX_CMATN;
+    ZsmxFmlkz = ZSMX_FMLKZ;
+    ZsmxKnskz = ZSMX_KNSKZ;
+    ZsmxVrtkz = ZSMX_VRTKZ;
+  }
+
+  association _MaterialMasterDaAll { with draft; }
+
+  validation ValidateTransportRequest on save ##NOT_ASSIGNED_TO_DETACT
+  {
+    create;
+    update;
+    delete;
+  }
+  validation ValidateDataConsistency on save
+  {
+    create;
+    update;
+  }
+
+}

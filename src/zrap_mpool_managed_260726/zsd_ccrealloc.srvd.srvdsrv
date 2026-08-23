@@ -1,0 +1,5 @@
+@EndUserText.label: 'Service Definition For CC Reallocation Request'
+define service ZSD_CCRealloc {
+  expose ZC_CostCentreRealloc     as ccrealloc;
+  expose ZC_CostCentreReallocLogs as logs;
+}

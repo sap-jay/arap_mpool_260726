@@ -1,0 +1,64 @@
+@Metadata.layer: #CORE
+@UI.presentationVariant: [{ maxItems: 20 }]
+ 
+@UI.headerInfo: {
+    typeName: 'Reallocation Request',
+    typeNamePlural: 'Reallocation Requests',
+    typeImageUrl: 'sap-icon://request',
+    title: {
+        type: #STANDARD,
+        criticalityRepresentation: #WITHOUT_ICON,
+        value: 'RequestId'
+
+    },
+    description: {
+        type: #STANDARD,
+        criticalityRepresentation: #WITHOUT_ICON,
+        value: 'Perner'
+    }
+}
+annotate entity ZC_CostCentreRealloc with
+{
+
+  @UI.facet: [
+  { id: 'General', purpose: #STANDARD, type:#IDENTIFICATION_REFERENCE, label: 'Request Details', position: 10 },
+  { id: 'Finance', purpose: #STANDARD, type:#FIELDGROUP_REFERENCE,targetQualifier: 'finance', label: 'Budget Impact', position: 20 },
+  { id: 'Logs', purpose: #STANDARD, type:#LINEITEM_REFERENCE, targetElement: '_logs', label: 'Approval Logs', position: 30 }]
+
+
+  @UI.lineItem: [{ position: 10 }]
+  @UI.identification: [{ position: 10  }]
+  RequestId;
+  @UI.lineItem: [{ position: 20 }]
+  @UI.identification: [{ position: 20  }]
+  Perner;
+  @UI.lineItem: [{ position: 30 }]
+  @UI.identification: [{ position: 30  }]
+  CurrentKostl;
+  @UI.lineItem: [{ position: 40 }]
+  @UI.identification: [{ position: 40  }]
+  NewKostal;
+  @UI.lineItem: [{ position: 50 }]
+  @UI.identification: [{ position: 50  }]
+  Reason;
+  @UI.lineItem: [{ position: 60 }]
+  @UI.identification: [{ position: 60  }]
+  Status;
+  @UI.lineItem: [{ position: 70 }]
+  @UI.identification: [{ position: 70  }]
+  StatusText;
+  @UI.fieldGroup: [{ qualifier: 'finance', position: 10 }]
+  BudgetImpactAmount;
+  @UI.identification: [{ position: 90  }]
+  RequestedBy;
+  @UI.identification: [{ position: 100  }]
+  RequestedAt;
+  @UI.identification: [{ position: 110  }]
+  ApprovedBy;
+  @UI.identification: [{ position: 120  }]
+  ApprovedAt;
+  @UI.identification: [{ position: 130  }]
+  RejectionReason;
+  @UI.hidden: true
+  LocalLastChanged;
+}
